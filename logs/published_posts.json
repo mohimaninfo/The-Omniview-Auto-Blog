@@ -70160,5 +70160,49 @@
     "has_video": false,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "2103160266844484795",
+    "title": "The 'digital-detachment' anxiety audit: 7 stress-tests for your mental health against ai-driven notification saturation",
+    "url": "https://theomniview.blogspot.com/2026/11/the-digital-detachment-anxiety-audit-7.html",
+    "genre": "health",
+    "topic": "mental-health",
+    "layer": "how-to-guides",
+    "labels": [
+      "Health",
+      "Mental Health",
+      "How-To Guides",
+      "digital anxiety",
+      "mental health",
+      "notification fatigue"
+    ],
+    "slug": "the-digital-detachment-anxiety-audit-7-stress-tests-for-your-mental-health-again",
+    "published_at": "2026-11-29T05:40:52+00:00",
+    "word_count": 966,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 3
+  },
+  {
+    "post_id": "8203675985774628527",
+    "title": "The 'LLM-poisoning' supply chain audit: 7 stress-tests for your RAG architecture against indirect prompt injection",
+    "url": "https://theomniview.blogspot.com/2026/11/the-llm-poisoning-supply-chain-audit-7.html",
+    "genre": "technology",
+    "topic": "cybersecurity",
+    "layer": "case-studies",
+    "labels": [
+      "Technology",
+      "Cybersecurity",
+      "Case Studies",
+      "RAG security",
+      "LLM poisoning",
+      "indirect prompt injection"
+    ],
+    "slug": "the-llm-poisoning-supply-chain-audit-7-stress-tests-for-your-rag-architecture-ag",
+    "published_at": "2026-11-29T05:41:10+00:00",
+    "word_count": 639,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
