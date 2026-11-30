@@ -70204,5 +70204,49 @@
     "has_video": true,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "8805200436645733115",
+    "title": "The 'quantum-decoherence' stability audit: 7 stress-tests for your cryogenic qubit array against environmental noise \u2014 A Research Articles Perspective",
+    "url": "https://theomniview.blogspot.com/2026/11/the-quantum-decoherence-stability-audit.html",
+    "genre": "science",
+    "topic": "physics",
+    "layer": "research-articles",
+    "labels": [
+      "Science",
+      "Physics",
+      "Research Articles",
+      "quantum decoherence",
+      "qubit stability",
+      "quantum computing physics"
+    ],
+    "slug": "the-quantum-decoherence-stability-audit-7-stress-tests-for-your-cryogenic-qubit-",
+    "published_at": "2026-11-30T06:13:15+00:00",
+    "word_count": 999,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "5618131540734402401",
+    "title": "the 'permafrost-methane' feedback audit: 7 stress-tests for your local climate-adaptation plan against rapid arctic thaw",
+    "url": "https://theomniview.blogspot.com/2026/11/the-permafrost-methane-feedback-audit-7.html",
+    "genre": "science",
+    "topic": "climate-environment",
+    "layer": "latest-news",
+    "labels": [
+      "Science",
+      "Climate & Environment",
+      "Latest News",
+      "permafrost methane feedback",
+      "climate adaptation strategies",
+      "arctic thaw impact"
+    ],
+    "slug": "the-permafrost-methane-feedback-audit-7-stress-tests-for-your-local-climate-adap",
+    "published_at": "2026-11-30T06:13:45+00:00",
+    "word_count": 808,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 5
   }
 ]
