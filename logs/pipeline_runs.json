@@ -83348,5 +83348,39 @@
         "reference_count": 5
       }
     ]
+  },
+  {
+    "run_start": "2026-12-01T14:14:38.279090",
+    "run_end": "2026-12-01T14:25:47.212832",
+    "posts_attempted": 2,
+    "posts_succeeded": 1,
+    "results": [
+      {
+        "error": "Gemini request failed after 3 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "post_index": 1
+      },
+      {
+        "post_id": "2143038403325163930",
+        "title": "The 'Deep-Work' Erosion Audit: 7 Stress-Tests for Your Creative Focus Against AI-Prompt Interruption \u2014 A Opinion Analysis Perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-deep-work-erosion-audit-7-stress.html",
+        "genre": "lifestyle",
+        "topic": "self-improvement",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Lifestyle",
+          "Self-Improvement",
+          "Opinion & Analysis",
+          "deep work",
+          "cognitive stamina",
+          "AI productivity"
+        ],
+        "slug": "the-deep-work-erosion-audit-7-stress-tests-for-your-creative-focus-against-ai-pr",
+        "published_at": "2026-12-01T14:30:46+00:00",
+        "word_count": 935,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
