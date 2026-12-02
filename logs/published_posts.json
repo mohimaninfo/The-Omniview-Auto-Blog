@@ -70270,5 +70270,49 @@
     "has_video": false,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "3244362466119931492",
+    "title": "The 'attention-residue' focus audit: 7 stress-tests for your deep work sessions against multi-tab browser fatigue",
+    "url": "https://theomniview.blogspot.com/2026/12/the-attention-residue-focus-audit-7.html",
+    "genre": "lifestyle",
+    "topic": "self-improvement",
+    "layer": "explainers",
+    "labels": [
+      "Lifestyle",
+      "Self-Improvement",
+      "Explainers",
+      "attention residue",
+      "deep work",
+      "digital focus"
+    ],
+    "slug": "the-attention-residue-focus-audit-7-stress-tests-for-your-deep-work-sessions-aga",
+    "published_at": "2026-12-02T20:09:00+00:00",
+    "word_count": 1094,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "8065397184603172801",
+    "title": "The 'proof-of-reserve' transparency audit: 7 stress-tests for your cryptocurrency exchange against fractional-reserve insolvency \u2014 A Opinion Analysis Perspective",
+    "url": "https://theomniview.blogspot.com/2026/12/the-proof-of-reserve-transparency-audit.html",
+    "genre": "finance",
+    "topic": "cryptocurrency",
+    "layer": "opinion-analysis",
+    "labels": [
+      "Finance",
+      "Cryptocurrency",
+      "Opinion & Analysis",
+      "cryptocurrency exchange",
+      "proof of reserve",
+      "crypto insolvency"
+    ],
+    "slug": "the-proof-of-reserve-transparency-audit-7-stress-tests-for-your-cryptocurrency-e",
+    "published_at": "2026-12-02T20:09:28+00:00",
+    "word_count": 908,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
