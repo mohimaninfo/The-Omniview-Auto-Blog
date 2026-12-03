@@ -70314,5 +70314,49 @@
     "has_video": false,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "878358364720784908",
+    "title": "The 'haptic-ghosting' feedback audit: 7 stress-tests for your VR headset against latency-induced motion sickness",
+    "url": "https://theomniview.blogspot.com/2026/12/the-haptic-ghosting-feedback-audit-7.html",
+    "genre": "technology",
+    "topic": "gadgets",
+    "layer": "listicles",
+    "labels": [
+      "Technology",
+      "Gadgets & Hardware",
+      "Listicles",
+      "VR headset latency",
+      "haptic feedback technology",
+      "virtual reality motion sickness"
+    ],
+    "slug": "the-haptic-ghosting-feedback-audit-7-stress-tests-for-your-vr-headset-against-la",
+    "published_at": "2026-12-03T23:49:31+00:00",
+    "word_count": 786,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "3087139664329621530",
+    "title": "the 'textile-to-textile' recycling audit: 7 stress-tests for your fashion brand\u2019s circular economy against chemical fiber-separation limits",
+    "url": "https://theomniview.blogspot.com/2026/12/the-textile-to-textile-recycling-audit.html",
+    "genre": "environment",
+    "topic": "circular-economy",
+    "layer": "case-studies",
+    "labels": [
+      "Environment",
+      "Circular Economy",
+      "Case Studies",
+      "textile-to-textile recycling",
+      "circular economy fashion",
+      "fiber separation technology"
+    ],
+    "slug": "the-textile-to-textile-recycling-audit-7-stress-tests-for-your-fashion-brands-ci",
+    "published_at": "2026-12-03T23:49:58+00:00",
+    "word_count": 679,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 5
   }
 ]
