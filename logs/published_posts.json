@@ -70358,5 +70358,49 @@
     "has_video": true,
     "image_count": 1,
     "reference_count": 5
+  },
+  {
+    "post_id": "9019984119452890179",
+    "title": "the 'last-mile' connectivity audit: 7 stress-tests for your travel itinerary against global cellular roaming fragmentation",
+    "url": "https://theomniview.blogspot.com/2026/12/the-last-mile-connectivity-audit-7.html",
+    "genre": "lifestyle",
+    "topic": "travel",
+    "layer": "case-studies",
+    "labels": [
+      "Lifestyle",
+      "Travel",
+      "Case Studies",
+      "travel connectivity",
+      "eSIM roaming",
+      "itinerary resilience"
+    ],
+    "slug": "the-last-mile-connectivity-audit-7-stress-tests-for-your-travel-itinerary-agains",
+    "published_at": "2026-12-04T13:01:14+00:00",
+    "word_count": 719,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "8355125475027908848",
+    "title": "The 'human-in-the-loop' mastery audit: 7 stress-tests for your junior developer career path against AI-driven code generation",
+    "url": "https://theomniview.blogspot.com/2026/12/the-human-in-loop-mastery-audit-7.html",
+    "genre": "education",
+    "topic": "skills-careers",
+    "layer": "listicles",
+    "labels": [
+      "Education",
+      "Skills & Careers",
+      "Listicles",
+      "junior developer career",
+      "AI-driven development",
+      "coding skills"
+    ],
+    "slug": "the-human-in-the-loop-mastery-audit-7-stress-tests-for-your-junior-developer-car",
+    "published_at": "2026-12-04T13:01:40+00:00",
+    "word_count": 892,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
