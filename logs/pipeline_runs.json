@@ -83538,5 +83538,57 @@
         "reference_count": 4
       }
     ]
+  },
+  {
+    "run_start": "2026-12-05T05:58:28.219426",
+    "run_end": "2026-12-05T05:59:30.371793",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "3360908538594067380",
+        "title": "The 'Uncanny Valley' Performance Audit: 7 Stress-Tests for Your Favorite Sci-Fi Reboots Against Modern CGI De-Aging",
+        "url": "https://theomniview.blogspot.com/2026/12/the-uncanny-valley-performance-audit-7.html",
+        "genre": "entertainment",
+        "topic": "film-tv",
+        "layer": "reviews",
+        "labels": [
+          "Entertainment",
+          "Film & TV",
+          "Reviews",
+          "CGI de-aging",
+          "film performance analysis",
+          "uncanny valley"
+        ],
+        "slug": "the-uncanny-valley-performance-audit-7-stress-tests-for-your-favorite-sci-fi-reb",
+        "published_at": "2026-12-05T06:04:04+00:00",
+        "word_count": 660,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "3606073652612350507",
+        "title": "The 'modular-design' longevity audit: 7 stress-tests for your consumer electronics roadmap against planned obsolescence mandates",
+        "url": "https://theomniview.blogspot.com/2026/12/the-modular-design-longevity-audit-7.html",
+        "genre": "environment",
+        "topic": "circular-economy",
+        "layer": "research-articles",
+        "labels": [
+          "Environment",
+          "Circular Economy",
+          "Research Articles",
+          "circular economy",
+          "modular design",
+          "planned obsolescence"
+        ],
+        "slug": "the-modular-design-longevity-audit-7-stress-tests-for-your-consumer-electronics-",
+        "published_at": "2026-12-05T06:04:29+00:00",
+        "word_count": 969,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
