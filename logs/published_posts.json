@@ -70446,5 +70446,49 @@
     "has_video": false,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "7850633936796856886",
+    "title": "The 'Passive-House' Retrofit Audit: 7 Stress-Tests for Your Historic Home Against Extreme Climate Volatility",
+    "url": "https://theomniview.blogspot.com/2026/12/the-passive-house-retrofit-audit-7.html",
+    "genre": "environment",
+    "topic": "sustainable-living",
+    "layer": "listicles",
+    "labels": [
+      "Environment",
+      "Sustainable Living",
+      "Listicles",
+      "passive house retrofit",
+      "sustainable home renovation",
+      "climate resilient housing"
+    ],
+    "slug": "the-passive-house-retrofit-audit-7-stress-tests-for-your-historic-home-against-e",
+    "published_at": "2026-12-06T05:53:06+00:00",
+    "word_count": 803,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 5
+  },
+  {
+    "post_id": "2217077539025367377",
+    "title": "The 'Maillard-Reaction' Flavor Audit: 7 Stress-Tests for Your Home Sear against Induction Cooktop Temperature Fluctuations",
+    "url": "https://theomniview.blogspot.com/2026/12/the-maillard-reaction-flavor-audit-7.html",
+    "genre": "lifestyle",
+    "topic": "food-cooking",
+    "layer": "explainers",
+    "labels": [
+      "Lifestyle",
+      "Food & Cooking",
+      "Explainers",
+      "induction cooking",
+      "Maillard reaction",
+      "searing steak"
+    ],
+    "slug": "the-maillard-reaction-flavor-audit-7-stress-tests-for-your-home-sear-against-ind",
+    "published_at": "2026-12-06T05:53:28+00:00",
+    "word_count": 1042,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
