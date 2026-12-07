@@ -70490,5 +70490,49 @@
     "has_video": true,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "8255079565506360905",
+    "title": "the 'embedded-finance' solvency audit: 7 stress-tests for your buy-now-pay-later (BNPL) habits against interest-rate volatility",
+    "url": "https://theomniview.blogspot.com/2026/12/the-embedded-finance-solvency-audit-7.html",
+    "genre": "finance",
+    "topic": "personal-finance",
+    "layer": "listicles",
+    "labels": [
+      "Finance",
+      "Personal Finance",
+      "Listicles",
+      "buy now pay later",
+      "personal finance management",
+      "credit score health"
+    ],
+    "slug": "the-embedded-finance-solvency-audit-7-stress-tests-for-your-buy-now-pay-later-bn",
+    "published_at": "2026-12-07T06:16:02+00:00",
+    "word_count": 839,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 5
+  },
+  {
+    "post_id": "4422582459278038766",
+    "title": "The 'agentic-workflow' delegation audit: 7 stress-tests for your management style against autonomous AI-agent task-handoffs",
+    "url": "https://theomniview.blogspot.com/2026/12/the-agentic-workflow-delegation-audit-7.html",
+    "genre": "society",
+    "topic": "digital-society",
+    "layer": "case-studies",
+    "labels": [
+      "Society",
+      "Digital Society",
+      "Case Studies",
+      "autonomous AI agents",
+      "agentic workflows",
+      "AI management"
+    ],
+    "slug": "the-agentic-workflow-delegation-audit-7-stress-tests-for-your-management-style-a",
+    "published_at": "2026-12-07T06:16:41+00:00",
+    "word_count": 704,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
