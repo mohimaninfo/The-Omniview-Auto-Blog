@@ -70534,5 +70534,49 @@
     "has_video": true,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "4388164900460406296",
+    "title": "The 'Venture-Debt' Trap Audit: 7 Stress-Tests for Your Startup\u2019s Runway Against Rising Interest-Rate Volatility",
+    "url": "https://theomniview.blogspot.com/2026/12/the-venture-debt-trap-audit-7-stress.html",
+    "genre": "finance",
+    "topic": "startups",
+    "layer": "interviews",
+    "labels": [
+      "Finance",
+      "Startups & Venture",
+      "Interviews",
+      "venture debt",
+      "startup runway",
+      "interest rate volatility"
+    ],
+    "slug": "the-venture-debt-trap-audit-7-stress-tests-for-your-startups-runway-against-risi",
+    "published_at": "2026-12-08T09:53:32+00:00",
+    "word_count": 965,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 6
+  },
+  {
+    "post_id": "4543868922854691535",
+    "title": "The 'FAST-channel' fragmentation audit: 7 stress-tests for your streaming subscription strategy against the rise of ad-supported linear TV \u2014 A Opinion Analysis Perspective",
+    "url": "https://theomniview.blogspot.com/2026/12/the-fast-channel-fragmentation-audit-7.html",
+    "genre": "entertainment",
+    "topic": "streaming",
+    "layer": "opinion-analysis",
+    "labels": [
+      "Entertainment",
+      "Streaming & Digital Media",
+      "Opinion & Analysis",
+      "FAST channels",
+      "streaming subscription strategy",
+      "cord-cutting"
+    ],
+    "slug": "the-fast-channel-fragmentation-audit-7-stress-tests-for-your-streaming-subscript",
+    "published_at": "2026-12-08T09:57:13+00:00",
+    "word_count": 927,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 5
   }
 ]
