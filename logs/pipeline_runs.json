@@ -83746,5 +83746,57 @@
         "reference_count": 5
       }
     ]
+  },
+  {
+    "run_start": "2026-12-09T09:37:05.799562",
+    "run_end": "2026-12-09T09:44:31.604021",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "4468272569552583227",
+        "title": "The 'human-curation' legacy audit: 7 stress-tests for your personal digital archive against ai-driven content saturation",
+        "url": "https://theomniview.blogspot.com/2026/12/the-human-curation-legacy-audit-7.html",
+        "genre": "society",
+        "topic": "culture",
+        "layer": "interviews",
+        "labels": [
+          "Society",
+          "Culture & Arts",
+          "Interviews",
+          "digital preservation",
+          "content saturation",
+          "ai-driven content"
+        ],
+        "slug": "the-human-curation-legacy-audit-7-stress-tests-for-your-personal-digital-archive",
+        "published_at": "2026-12-09T09:46:31+00:00",
+        "word_count": 1040,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "4276001169935485092",
+        "title": "The 'Local-LLM' privacy audit: 7 stress-tests for your home-server storage against AI-driven data scraping",
+        "url": "https://theomniview.blogspot.com/2026/12/the-local-llm-privacy-audit-7-stress.html",
+        "genre": "technology",
+        "topic": "gadgets",
+        "layer": "listicles",
+        "labels": [
+          "Technology",
+          "Gadgets & Hardware",
+          "Listicles",
+          "local LLM privacy",
+          "home server security",
+          "AI data protection"
+        ],
+        "slug": "the-local-llm-privacy-audit-7-stress-tests-for-your-home-server-storage-against-",
+        "published_at": "2026-12-09T09:49:30+00:00",
+        "word_count": 835,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
