@@ -83814,5 +83814,57 @@
         "post_index": 2
       }
     ]
+  },
+  {
+    "run_start": "2026-12-11T13:39:32.897965",
+    "run_end": "2026-12-11T13:43:33.057475",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "98912562543095081",
+        "title": "The 'island-mode' resilience audit: 7 stress-tests for your home solar battery against grid-frequency instability \u2014 A How To Guides Perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-island-mode-resilience-audit-7.html",
+        "genre": "environment",
+        "topic": "renewable-energy",
+        "layer": "how-to-guides",
+        "labels": [
+          "Environment",
+          "Renewable Energy",
+          "How-To Guides",
+          "home solar battery",
+          "grid resilience",
+          "renewable energy storage"
+        ],
+        "slug": "the-island-mode-resilience-audit-7-stress-tests-for-your-home-solar-battery-agai",
+        "published_at": "2026-12-11T13:44:55+00:00",
+        "word_count": 1055,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "4290065600130318619",
+        "title": "The 'synthetic-friendship' intimacy audit: 7 stress-tests for your platonic relationships against ai-driven companion apps \u2014 a opinion analysis perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-synthetic-friendship-intimacy-audit.html",
+        "genre": "society",
+        "topic": "social-trends",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Society",
+          "Social Trends",
+          "Opinion & Analysis",
+          "AI companion apps",
+          "social isolation",
+          "emotional labor"
+        ],
+        "slug": "the-synthetic-friendship-intimacy-audit-7-stress-tests-for-your-platonic-relatio",
+        "published_at": "2026-12-11T13:48:32+00:00",
+        "word_count": 1092,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
