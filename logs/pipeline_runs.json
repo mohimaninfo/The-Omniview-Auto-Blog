@@ -83866,5 +83866,57 @@
         "reference_count": 4
       }
     ]
+  },
+  {
+    "run_start": "2026-12-12T13:39:50.532354",
+    "run_end": "2026-12-12T13:40:53.009693",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "1359531006742776561",
+        "title": "The 'retrieval-fluency' mastery audit: 7 stress-tests for your study routine against the illusion of competence",
+        "url": "https://theomniview.blogspot.com/2026/12/the-retrieval-fluency-mastery-audit-7.html",
+        "genre": "education",
+        "topic": "learning-science",
+        "layer": "how-to-guides",
+        "labels": [
+          "Education",
+          "Learning Science",
+          "How-To Guides",
+          "retrieval practice",
+          "learning science",
+          "metacognition"
+        ],
+        "slug": "the-retrieval-fluency-mastery-audit-7-stress-tests-for-your-study-routine-agains",
+        "published_at": "2026-12-12T13:45:15+00:00",
+        "word_count": 1064,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 3
+      },
+      {
+        "post_id": "3496872673721819455",
+        "title": "The 'ghost-subscriber' churn audit: 7 stress-tests for your SaaS retention metrics against ai-driven account automation",
+        "url": "https://theomniview.blogspot.com/2026/12/the-ghost-subscriber-churn-audit-7.html",
+        "genre": "society",
+        "topic": "social-trends",
+        "layer": "listicles",
+        "labels": [
+          "Society",
+          "Social Trends",
+          "Listicles",
+          "SaaS churn",
+          "AI agents",
+          "subscription economy"
+        ],
+        "slug": "the-ghost-subscriber-churn-audit-7-stress-tests-for-your-saas-retention-metrics-",
+        "published_at": "2026-12-12T13:45:51+00:00",
+        "word_count": 848,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
