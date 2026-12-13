@@ -83918,5 +83918,57 @@
         "reference_count": 4
       }
     ]
+  },
+  {
+    "run_start": "2026-12-13T11:39:48.678210",
+    "run_end": "2026-12-13T11:40:31.848381",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "3867803775194135982",
+        "title": "The 'Digital-Twin' maintenance audit: 7 stress-tests for your manufacturing circular economy against real-time predictive failure",
+        "url": "https://theomniview.blogspot.com/2026/12/the-digital-twin-maintenance-audit-7.html",
+        "genre": "environment",
+        "topic": "circular-economy",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Environment",
+          "Circular Economy",
+          "Opinion & Analysis",
+          "circular economy",
+          "digital twin",
+          "predictive maintenance"
+        ],
+        "slug": "the-digital-twin-maintenance-audit-7-stress-tests-for-your-manufacturing-circula",
+        "published_at": "2026-12-13T11:45:11+00:00",
+        "word_count": 728,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "104136748087706407",
+        "title": "The 'bifacial-gain' efficiency audit: 7 stress-tests for your solar farm yield against extreme albedo fluctuations",
+        "url": "https://theomniview.blogspot.com/2026/12/the-bifacial-gain-efficiency-audit-7.html",
+        "genre": "environment",
+        "topic": "renewable-energy",
+        "layer": "latest-news",
+        "labels": [
+          "Environment",
+          "Renewable Energy",
+          "Latest News",
+          "bifacial solar panels",
+          "solar farm efficiency",
+          "albedo effect"
+        ],
+        "slug": "the-bifacial-gain-efficiency-audit-7-stress-tests-for-your-solar-farm-yield-agai",
+        "published_at": "2026-12-13T11:45:31+00:00",
+        "word_count": 740,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 3
+      }
+    ]
   }
 ]
