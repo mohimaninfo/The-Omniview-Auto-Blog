@@ -83970,5 +83970,57 @@
         "reference_count": 3
       }
     ]
+  },
+  {
+    "run_start": "2026-12-14T12:25:12.590675",
+    "run_end": "2026-12-14T12:26:00.229778",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "5273809907693560311",
+        "title": "the 'algorithmic-grief' legacy audit: 7 stress-tests for your digital estate against ai-driven personality simulation",
+        "url": "https://theomniview.blogspot.com/2026/12/the-algorithmic-grief-legacy-audit-7.html",
+        "genre": "society",
+        "topic": "social-trends",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Society",
+          "Social Trends",
+          "Opinion & Analysis",
+          "algorithmic grief",
+          "digital legacy planning",
+          "ai personality simulation"
+        ],
+        "slug": "the-algorithmic-grief-legacy-audit-7-stress-tests-for-your-digital-estate-agains",
+        "published_at": "2026-12-14T12:30:36+00:00",
+        "word_count": 1041,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "3209866538925755352",
+        "title": "The 'Shadow-Manager' Oversight Audit: 7 stress-tests for your leadership style against AI-agent performance reviews",
+        "url": "https://theomniview.blogspot.com/2026/12/the-shadow-manager-oversight-audit-7.html",
+        "genre": "business",
+        "topic": "leadership",
+        "layer": "interviews",
+        "labels": [
+          "Business",
+          "Leadership & Management",
+          "Interviews",
+          "AI performance management",
+          "leadership strategy",
+          "workplace AI ethics"
+        ],
+        "slug": "the-shadow-manager-oversight-audit-7-stress-tests-for-your-leadership-style-agai",
+        "published_at": "2026-12-14T12:30:59+00:00",
+        "word_count": 982,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
