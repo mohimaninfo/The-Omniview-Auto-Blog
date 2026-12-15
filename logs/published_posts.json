@@ -70798,5 +70798,49 @@
     "has_video": true,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "2478099909653232960",
+    "title": "The 'handheld-thermal' throttling audit: 7 stress-tests for your portable gaming console against AAA-title heat saturation",
+    "url": "https://theomniview.blogspot.com/2026/12/the-handheld-thermal-throttling-audit-7.html",
+    "genre": "entertainment",
+    "topic": "gaming",
+    "layer": "listicles",
+    "labels": [
+      "Entertainment",
+      "Gaming",
+      "Listicles",
+      "handheld gaming consoles",
+      "thermal throttling",
+      "portable gaming performance"
+    ],
+    "slug": "the-handheld-thermal-throttling-audit-7-stress-tests-for-your-portable-gaming-co",
+    "published_at": "2026-12-15T18:23:07+00:00",
+    "word_count": 824,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "3804774596909055330",
+    "title": "The 'sovereign-data' migration audit: 7 stress-tests for your national digital infrastructure against cross-border cloud-sovereignty disputes",
+    "url": "https://theomniview.blogspot.com/2026/12/the-sovereign-data-migration-audit-7.html",
+    "genre": "society",
+    "topic": "global-affairs",
+    "layer": "latest-news",
+    "labels": [
+      "Society",
+      "Global Affairs",
+      "Latest News",
+      "data sovereignty",
+      "digital infrastructure",
+      "cloud geopolitics"
+    ],
+    "slug": "the-sovereign-data-migration-audit-7-stress-tests-for-your-national-digital-infr",
+    "published_at": "2026-12-15T18:23:24+00:00",
+    "word_count": 877,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
