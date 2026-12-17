@@ -84126,5 +84126,57 @@
         "reference_count": 4
       }
     ]
+  },
+  {
+    "run_start": "2026-12-17T04:38:33.526652",
+    "run_end": "2026-12-17T04:39:56.143882",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "3324552319898131774",
+        "title": "The 'algorithmic-alpha' liquidity audit: 7 stress-tests for your high-yield savings strategy against automated rate-chasing",
+        "url": "https://theomniview.blogspot.com/2026/12/the-algorithmic-alpha-liquidity-audit-7.html",
+        "genre": "finance",
+        "topic": "investing",
+        "layer": "latest-news",
+        "labels": [
+          "Finance",
+          "Investing",
+          "Latest News",
+          "high-yield savings account",
+          "automated investing",
+          "liquidity risk"
+        ],
+        "slug": "the-algorithmic-alpha-liquidity-audit-7-stress-tests-for-your-high-yield-savings",
+        "published_at": "2026-12-17T04:44:27+00:00",
+        "word_count": 827,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "8840422366381120492",
+        "title": "The 'Over-Tourism' Resilience Audit: 7 Stress-Tests for Your Travel Itinerary Against Crowdsourced Destination Saturation",
+        "url": "https://theomniview.blogspot.com/2026/12/the-over-tourism-resilience-audit-7.html",
+        "genre": "lifestyle",
+        "topic": "travel",
+        "layer": "explainers",
+        "labels": [
+          "Lifestyle",
+          "Travel",
+          "Explainers",
+          "over-tourism",
+          "sustainable travel",
+          "travel itinerary planning"
+        ],
+        "slug": "the-over-tourism-resilience-audit-7-stress-tests-for-your-travel-itinerary-again",
+        "published_at": "2026-12-17T04:44:55+00:00",
+        "word_count": 1194,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 3
+      }
+    ]
   }
 ]
