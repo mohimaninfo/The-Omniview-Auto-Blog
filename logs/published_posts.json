@@ -70974,5 +70974,49 @@
     "has_video": false,
     "image_count": 1,
     "reference_count": 4
+  },
+  {
+    "post_id": "4414647669032543901",
+    "title": "The 'EVM-bridge' security audit: 7 stress-tests for your cross-chain asset liquidity against wormhole-style smart contract exploits",
+    "url": "https://theomniview.blogspot.com/2026/12/the-evm-bridge-security-audit-7-stress.html",
+    "genre": "finance",
+    "topic": "cryptocurrency",
+    "layer": "latest-news",
+    "labels": [
+      "Finance",
+      "Cryptocurrency",
+      "Latest News",
+      "cross-chain bridge security",
+      "EVM bridge exploits",
+      "smart contract audit"
+    ],
+    "slug": "the-evm-bridge-security-audit-7-stress-tests-for-your-cross-chain-asset-liquidit",
+    "published_at": "2026-12-19T03:56:10+00:00",
+    "word_count": 811,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "6637377508301314115",
+    "title": "The 'content-churn' library audit: 7 stress-tests for your streaming subscription strategy against platform-wide content purging",
+    "url": "https://theomniview.blogspot.com/2026/12/the-content-churn-library-audit-7.html",
+    "genre": "entertainment",
+    "topic": "streaming",
+    "layer": "opinion-analysis",
+    "labels": [
+      "Entertainment",
+      "Streaming & Digital Media",
+      "Opinion & Analysis",
+      "streaming subscription",
+      "content removal",
+      "streaming services"
+    ],
+    "slug": "the-content-churn-library-audit-7-stress-tests-for-your-streaming-subscription-s",
+    "published_at": "2026-12-19T03:56:30+00:00",
+    "word_count": 956,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
