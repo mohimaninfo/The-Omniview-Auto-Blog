@@ -84334,5 +84334,57 @@
         "reference_count": 5
       }
     ]
+  },
+  {
+    "run_start": "2026-12-21T03:56:06.665423",
+    "run_end": "2026-12-21T03:56:50.382517",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "4000850451500444979",
+        "title": "The 'zero-interest' windfall audit: 7 stress-tests for your high-yield savings strategy against federal rate-cut cycles",
+        "url": "https://theomniview.blogspot.com/2026/12/the-zero-interest-windfall-audit-7.html",
+        "genre": "finance",
+        "topic": "personal-finance",
+        "layer": "explainers",
+        "labels": [
+          "Finance",
+          "Personal Finance",
+          "Explainers",
+          "high-yield savings account",
+          "interest rate cuts",
+          "personal finance strategy"
+        ],
+        "slug": "the-zero-interest-windfall-audit-7-stress-tests-for-your-high-yield-savings-stra",
+        "published_at": "2026-12-21T04:01:29+00:00",
+        "word_count": 1142,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "1391615963938480055",
+        "title": "The 'Open-Source' Classroom Audit: 7 Stress-Tests for Your K-12 District\u2019s IT Procurement Against AI-Driven Vendor Lock-In",
+        "url": "https://theomniview.blogspot.com/2026/12/the-open-source-classroom-audit-7.html",
+        "genre": "education",
+        "topic": "k12",
+        "layer": "latest-news",
+        "labels": [
+          "Education",
+          "K-12 Education",
+          "Latest News",
+          "k12 edtech",
+          "ai-driven vendor lock-in",
+          "open-source classroom tools"
+        ],
+        "slug": "the-open-source-classroom-audit-7-stress-tests-for-your-k-12-districts-it-procur",
+        "published_at": "2026-12-21T04:01:49+00:00",
+        "word_count": 898,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
