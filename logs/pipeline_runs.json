@@ -84438,5 +84438,57 @@
         "reference_count": 5
       }
     ]
+  },
+  {
+    "run_start": "2026-12-23T04:46:16.534726",
+    "run_end": "2026-12-23T04:46:56.370973",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "8767837122012684552",
+        "title": "The 'degree-credential' inflation audit: 7 stress-tests for your university\u2019s long-term value proposition against the rise of skills-based hiring \u2014 a opinion analysis perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-degree-credential-inflation-audit-7.html",
+        "genre": "education",
+        "topic": "higher-education",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Education",
+          "Higher Education",
+          "Opinion & Analysis",
+          "higher-education trends",
+          "skills-based hiring",
+          "degree inflation"
+        ],
+        "slug": "the-degree-credential-inflation-audit-7-stress-tests-for-your-universitys-long-t",
+        "published_at": "2026-12-23T04:51:33+00:00",
+        "word_count": 807,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 3
+      },
+      {
+        "post_id": "5829778789671143920",
+        "title": "The 'ai-proctoring' integrity audit: 7 stress-tests for your university\u2019s remote examination framework against generative-ai bypasses",
+        "url": "https://theomniview.blogspot.com/2026/12/the-ai-proctoring-integrity-audit-7.html",
+        "genre": "education",
+        "topic": "higher-education",
+        "layer": "research-articles",
+        "labels": [
+          "Education",
+          "Higher Education",
+          "Research Articles",
+          "ai proctoring",
+          "academic integrity",
+          "generative ai in higher education"
+        ],
+        "slug": "the-ai-proctoring-integrity-audit-7-stress-tests-for-your-universitys-remote-exa",
+        "published_at": "2026-12-23T04:51:55+00:00",
+        "word_count": 816,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
