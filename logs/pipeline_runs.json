@@ -84490,5 +84490,57 @@
         "reference_count": 4
       }
     ]
+  },
+  {
+    "run_start": "2026-12-24T04:52:02.872531",
+    "run_end": "2026-12-24T04:52:42.046584",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "1257018129083742712",
+        "title": "the 'stellar-jitter' exoplanet audit: 7 stress-tests for your habitable-zone data against stellar activity interference \u2014 a research articles perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-stellar-jitter-exoplanet-audit-7.html",
+        "genre": "science",
+        "topic": "space-astronomy",
+        "layer": "research-articles",
+        "labels": [
+          "Science",
+          "Space & Astronomy",
+          "Research Articles",
+          "exoplanet detection",
+          "stellar activity",
+          "radial velocity method"
+        ],
+        "slug": "the-stellar-jitter-exoplanet-audit-7-stress-tests-for-your-habitable-zone-data-a",
+        "published_at": "2026-12-24T04:57:25+00:00",
+        "word_count": 1004,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "3539567868550112809",
+        "title": "The 'founder-equity' divorce audit: 7 stress-tests for your startup\u2019s cap table against personal financial fallout \u2014 A Interviews Perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-founder-equity-divorce-audit-7.html",
+        "genre": "business",
+        "topic": "entrepreneurship",
+        "layer": "interviews",
+        "labels": [
+          "Business",
+          "Entrepreneurship",
+          "Interviews",
+          "startup equity protection",
+          "cap table management",
+          "founder divorce risks"
+        ],
+        "slug": "the-founder-equity-divorce-audit-7-stress-tests-for-your-startups-cap-table-agai",
+        "published_at": "2026-12-24T04:57:41+00:00",
+        "word_count": 1042,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 5
+      }
+    ]
   }
 ]
