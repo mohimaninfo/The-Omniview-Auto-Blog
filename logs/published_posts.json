@@ -71238,5 +71238,49 @@
     "has_video": true,
     "image_count": 1,
     "reference_count": 5
+  },
+  {
+    "post_id": "1918178518945818678",
+    "title": "The 'context-window' fragmentation audit: 7 stress-tests for your long-form technical documentation against AI-driven hallucination loops \u2014 A Explainers Perspective",
+    "url": "https://theomniview.blogspot.com/2026/12/the-context-window-fragmentation-audit.html",
+    "genre": "technology",
+    "topic": "artificial-intelligence",
+    "layer": "explainers",
+    "labels": [
+      "Technology",
+      "Artificial Intelligence",
+      "Explainers",
+      "AI context window",
+      "technical documentation",
+      "AI hallucination"
+    ],
+    "slug": "the-context-window-fragmentation-audit-7-stress-tests-for-your-long-form-technic",
+    "published_at": "2026-12-25T04:43:31+00:00",
+    "word_count": 1009,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "7926462782038268928",
+    "title": "the 'climate-attribution' liability audit: 7 stress-tests for your corporate legal strategy against emerging loss and damage litigation",
+    "url": "https://theomniview.blogspot.com/2026/12/the-climate-attribution-liability-audit.html",
+    "genre": "environment",
+    "topic": "climate-policy",
+    "layer": "opinion-analysis",
+    "labels": [
+      "Environment",
+      "Climate Policy",
+      "Opinion & Analysis",
+      "climate litigation",
+      "loss and damage",
+      "corporate liability"
+    ],
+    "slug": "the-climate-attribution-liability-audit-7-stress-tests-for-your-corporate-legal-",
+    "published_at": "2026-12-25T04:43:56+00:00",
+    "word_count": 910,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 6
   }
 ]
