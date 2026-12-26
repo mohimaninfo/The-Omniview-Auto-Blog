@@ -84594,5 +84594,57 @@
         "reference_count": 6
       }
     ]
+  },
+  {
+    "run_start": "2026-12-26T04:34:44.483941",
+    "run_end": "2026-12-26T04:37:20.346537",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "8686387044444080634",
+        "title": "the 'byod-vulnerability' classroom audit: 7 stress-tests for your k-12 district\u2019s network security against student-owned ai-enabled hardware",
+        "url": "https://theomniview.blogspot.com/2026/12/the-byod-vulnerability-classroom-audit.html",
+        "genre": "education",
+        "topic": "k12",
+        "layer": "latest-news",
+        "labels": [
+          "Education",
+          "K-12 Education",
+          "Latest News",
+          "k-12 network security",
+          "byod policy",
+          "school cybersecurity"
+        ],
+        "slug": "the-byod-vulnerability-classroom-audit-7-stress-tests-for-your-k-12-districts-ne",
+        "published_at": "2026-12-26T04:40:05+00:00",
+        "word_count": 811,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "1120055078359969180",
+        "title": "the 'floating-solar' scalability audit: 7 stress-tests for your reservoir-based pv project against extreme hydro-fluctuations \u2014 a case studies perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-floating-solar-scalability-audit-7.html",
+        "genre": "environment",
+        "topic": "renewable-energy",
+        "layer": "case-studies",
+        "labels": [
+          "Environment",
+          "Renewable Energy",
+          "Case Studies",
+          "floating solar",
+          "floating photovoltaics",
+          "renewable energy case studies"
+        ],
+        "slug": "the-floating-solar-scalability-audit-7-stress-tests-for-your-reservoir-based-pv-",
+        "published_at": "2026-12-26T04:42:19+00:00",
+        "word_count": 789,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 3
+      }
+    ]
   }
 ]
