@@ -84646,5 +84646,57 @@
         "reference_count": 3
       }
     ]
+  },
+  {
+    "run_start": "2026-12-27T04:17:32.992771",
+    "run_end": "2026-12-27T04:18:10.386688",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "8221690108863007938",
+        "title": "The 'Bio-Data' Sovereignty Audit: 7 Stress-Tests for Your Wearable Health Tracker Against Corporate Data Mining \u2014 A Reviews Perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-bio-data-sovereignty-audit-7-stress.html",
+        "genre": "health",
+        "topic": "wellness",
+        "layer": "reviews",
+        "labels": [
+          "Health",
+          "Wellness & Lifestyle",
+          "Reviews",
+          "wearable health tracker privacy",
+          "biometric data protection",
+          "wellness tech security"
+        ],
+        "slug": "the-bio-data-sovereignty-audit-7-stress-tests-for-your-wearable-health-tracker-a",
+        "published_at": "2026-12-27T04:22:51+00:00",
+        "word_count": 612,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "6372220912049760210",
+        "title": "The 'input-latency' competitive audit: 7 stress-tests for your gaming mouse against high-polling rate sensor jitter",
+        "url": "https://theomniview.blogspot.com/2026/12/the-input-latency-competitive-audit-7.html",
+        "genre": "entertainment",
+        "topic": "gaming",
+        "layer": "explainers",
+        "labels": [
+          "Entertainment",
+          "Gaming",
+          "Explainers",
+          "gaming mouse input latency",
+          "polling rate jitter",
+          "competitive gaming hardware"
+        ],
+        "slug": "the-input-latency-competitive-audit-7-stress-tests-for-your-gaming-mouse-against",
+        "published_at": "2026-12-27T04:23:09+00:00",
+        "word_count": 935,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 2
+      }
+    ]
   }
 ]
