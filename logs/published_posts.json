@@ -71370,5 +71370,49 @@
     "has_video": true,
     "image_count": 1,
     "reference_count": 2
+  },
+  {
+    "post_id": "5752217461477905528",
+    "title": "the 'destination-drift' itinerary audit: 7 stress-tests for your travel plans against ai-driven predictive rerouting",
+    "url": "https://theomniview.blogspot.com/2026/12/the-destination-drift-itinerary-audit-7.html",
+    "genre": "lifestyle",
+    "topic": "travel",
+    "layer": "case-studies",
+    "labels": [
+      "Lifestyle",
+      "Travel",
+      "Case Studies",
+      "travel planning",
+      "algorithmic travel",
+      "itinerary optimization"
+    ],
+    "slug": "the-destination-drift-itinerary-audit-7-stress-tests-for-your-travel-plans-again",
+    "published_at": "2026-12-28T04:51:17+00:00",
+    "word_count": 742,
+    "has_video": true,
+    "image_count": 1,
+    "reference_count": 4
+  },
+  {
+    "post_id": "573513386517459213",
+    "title": "The 'virtual-power-plant' integration audit: 7 stress-tests for your residential solar setup against peak-demand VPP orchestration",
+    "url": "https://theomniview.blogspot.com/2026/12/the-virtual-power-plant-integration.html",
+    "genre": "environment",
+    "topic": "renewable-energy",
+    "layer": "opinion-analysis",
+    "labels": [
+      "Environment",
+      "Renewable Energy",
+      "Opinion & Analysis",
+      "virtual power plant",
+      "solar battery storage",
+      "grid-interactive home"
+    ],
+    "slug": "the-virtual-power-plant-integration-audit-7-stress-tests-for-your-residential-so",
+    "published_at": "2026-12-28T04:51:38+00:00",
+    "word_count": 984,
+    "has_video": false,
+    "image_count": 1,
+    "reference_count": 4
   }
 ]
