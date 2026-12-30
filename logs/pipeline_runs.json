@@ -84750,5 +84750,57 @@
         "reference_count": 4
       }
     ]
+  },
+  {
+    "run_start": "2026-12-30T04:54:49.107664",
+    "run_end": "2026-12-30T04:55:52.401854",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "3882154641763077660",
+        "title": "the 'kinematic-drift' precision audit: 7 stress-tests for your cobot assembly line against long-term joint degradation",
+        "url": "https://theomniview.blogspot.com/2026/12/the-kinematic-drift-precision-audit-7.html",
+        "genre": "technology",
+        "topic": "robotics",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Technology",
+          "Robotics",
+          "Opinion & Analysis",
+          "collaborative robots",
+          "cobot maintenance",
+          "robotics precision"
+        ],
+        "slug": "the-kinematic-drift-precision-audit-7-stress-tests-for-your-cobot-assembly-line-",
+        "published_at": "2026-12-30T05:00:35+00:00",
+        "word_count": 959,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "2926424395498250764",
+        "title": "the 'sovereign-cloud' infrastructure audit: 7 stress-tests for your national data residency against cross-border latency and geopolitical seizure \u2014 A Explainers Perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-sovereign-cloud-infrastructure.html",
+        "genre": "society",
+        "topic": "global-affairs",
+        "layer": "explainers",
+        "labels": [
+          "Society",
+          "Global Affairs",
+          "Explainers",
+          "sovereign cloud",
+          "data residency",
+          "geopolitical risk"
+        ],
+        "slug": "the-sovereign-cloud-infrastructure-audit-7-stress-tests-for-your-national-data-r",
+        "published_at": "2026-12-30T05:00:51+00:00",
+        "word_count": 1007,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
