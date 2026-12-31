@@ -84802,5 +84802,57 @@
         "reference_count": 4
       }
     ]
+  },
+  {
+    "run_start": "2026-12-31T04:58:34.868574",
+    "run_end": "2026-12-31T04:59:33.626794",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "6844258287882387919",
+        "title": "the 'gas-fee' volatility audit: 7 stress-tests for your layer-2 scaling strategy against network congestion spikes \u2014 a opinion analysis perspective",
+        "url": "https://theomniview.blogspot.com/2026/12/the-gas-fee-volatility-audit-7-stress.html",
+        "genre": "finance",
+        "topic": "cryptocurrency",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Finance",
+          "Cryptocurrency",
+          "Opinion & Analysis",
+          "layer-2 scaling",
+          "ethereum gas fees",
+          "crypto transaction costs"
+        ],
+        "slug": "the-gas-fee-volatility-audit-7-stress-tests-for-your-layer-2-scaling-strategy-ag",
+        "published_at": "2026-12-31T05:04:14+00:00",
+        "word_count": 956,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "1732944744360864079",
+        "title": "the 'ultra-processed' bioavailability audit: 7 stress-tests for your daily supplement stack against synthetic nutrient absorption",
+        "url": "https://theomniview.blogspot.com/2026/12/the-ultra-processed-bioavailability.html",
+        "genre": "health",
+        "topic": "nutrition",
+        "layer": "reviews",
+        "labels": [
+          "Health",
+          "Nutrition & Diet",
+          "Reviews",
+          "bioavailability",
+          "supplement absorption",
+          "synthetic vitamins"
+        ],
+        "slug": "the-ultra-processed-bioavailability-audit-7-stress-tests-for-your-daily-suppleme",
+        "published_at": "2026-12-31T05:04:33+00:00",
+        "word_count": 594,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 3
+      }
+    ]
   }
 ]
