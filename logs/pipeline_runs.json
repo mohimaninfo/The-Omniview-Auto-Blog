@@ -84854,5 +84854,57 @@
         "reference_count": 3
       }
     ]
+  },
+  {
+    "run_start": "2027-01-01T05:20:19.848279",
+    "run_end": "2027-01-01T05:21:00.595133",
+    "posts_attempted": 2,
+    "posts_succeeded": 2,
+    "results": [
+      {
+        "post_id": "5274877613944414236",
+        "title": "the 'portfolio-career' pivot audit: 7 stress-tests for your multi-hyphenate income stream against platform-driven algorithmic instability",
+        "url": "https://theomniview.blogspot.com/2026/12/the-portfolio-career-pivot-audit-7.html",
+        "genre": "education",
+        "topic": "skills-careers",
+        "layer": "how-to-guides",
+        "labels": [
+          "Education",
+          "Skills & Careers",
+          "How-To Guides",
+          "portfolio career",
+          "freelance income diversification",
+          "career resilience"
+        ],
+        "slug": "the-portfolio-career-pivot-audit-7-stress-tests-for-your-multi-hyphenate-income-",
+        "published_at": "2027-01-01T05:25:45+00:00",
+        "word_count": 994,
+        "has_video": true,
+        "image_count": 1,
+        "reference_count": 4
+      },
+      {
+        "post_id": "2026689251625167583",
+        "title": "The 'algorithmic-class' mobility audit: 7 stress-tests for your social ladder against predictive wealth-scoring algorithms",
+        "url": "https://theomniview.blogspot.com/2026/12/the-algorithmic-class-mobility-audit-7.html",
+        "genre": "society",
+        "topic": "inequality",
+        "layer": "opinion-analysis",
+        "labels": [
+          "Society",
+          "Inequality & Justice",
+          "Opinion & Analysis",
+          "algorithmic inequality",
+          "social mobility",
+          "predictive wealth scoring"
+        ],
+        "slug": "the-algorithmic-class-mobility-audit-7-stress-tests-for-your-social-ladder-again",
+        "published_at": "2027-01-01T05:25:59+00:00",
+        "word_count": 884,
+        "has_video": false,
+        "image_count": 1,
+        "reference_count": 4
+      }
+    ]
   }
 ]
